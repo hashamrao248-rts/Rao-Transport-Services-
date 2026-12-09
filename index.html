@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Rao Transport Services — reliable transport and vehicle rental services across Karachi.">
+  <title>Rao Transport Services | Karachi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">RT</span><span>RAO <b>TRANSPORT</b><small>SERVICES · KARACHI</small></span></a><a class="nav-cta" href="#booking">Book a Vehicle <span>↗</span></a></header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><i></i> YOUR KARACHI TRANSPORT PARTNER</div>
+    <h1>Every journey.<br><em>Handled with care.</em></h1>
+    <p>Comfortable and dependable transport solutions for family trips, weddings, corporate travel, picnics and more — anywhere in Karachi.</p>
+    <div class="hero-actions"><a class="btn primary" href="#booking">Book Your Ride <span>↗</span></a><a class="text-link" href="#fleet">Explore our fleet ↓</a></div>
+    <div class="hero-proof"><span>01</span><div><b>Karachi-wide service</b><small>Pickup and drop across Karachi</small></div><span class="proof-line"></span><div><b>Multiple vehicle options</b><small>For small and large groups</small></div></div>
+  </div>
+  <div class="hero-visual"><div class="hero-photo"></div><div class="photo-tag"><span class="tag-dot"></span> READY FOR YOUR NEXT JOURNEY</div><div class="hero-stamp">RTS<br><small>EST. KARACHI</small></div></div>
+</section>
+<section class="booking-section" id="booking"><div class="section-kicker">LET'S GET YOU MOVING</div><div class="booking-heading"><div><h2>Plan your <em>booking.</em></h2><p>Share your trip details. Our team will contact you to confirm availability and pricing.</p></div><div class="step-note">BOOKING REQUEST <b>01 / 01</b></div></div>
+<form id="bookingForm" class="booking-card">
+  <div class="form-grid">
+    <label>YOUR NAME<input id="customerName" required placeholder="Enter your name"></label>
+    <label>PHONE / WHATSAPP<input id="customerPhone" required inputmode="tel" placeholder="03XX XXXXXXX"></label>
+    <label class="wide">PICKUP LOCATION<input id="pickup" required placeholder="Where should we pick you up?"></label>
+    <label class="wide">DROP-OFF LOCATION<input id="dropoff" required placeholder="Where are you going?"></label>
+    <label>PICKUP DATE & TIME<input id="pickupDate" type="datetime-local" required></label>
+    <label>DROP DATE & TIME<input id="dropDate" type="datetime-local"></label>
+    <label class="wide">SELECT VEHICLE<select id="vehicleSelect" required><option value="">Choose a vehicle</option><option>Toyota Hiace — 14 seats</option><option>Grand Cabin Hiace — 16 seats (AC)</option><option>HiRoof</option><option>Coaster — 35 seats</option><option>Hino Bus — 65 seats</option><option>AC Mini Bus — 25 seats</option><option>Need guidance / Not sure</option></select></label>
+    <label class="wide">ADDITIONAL DETAILS<textarea id="notes" rows="2" placeholder="Trip purpose, number of passengers or any other details (optional)"></textarea></label>
+  </div>
+  <button class="btn primary submit-btn" type="submit">Send Booking Request on WhatsApp <span>↗</span></button>
+  <p class="form-foot">Your request will open in WhatsApp. Booking is confirmed only after our team contacts you.</p>
+</form></section>
+<section class="fleet-section" id="fleet"><div class="section-kicker">OUR VEHICLES</div><div class="section-title-row"><div><h2>Choose the right <em>ride.</em></h2><p>Options for different group sizes and travel needs.</p></div><span class="fleet-count">FLEET / <b id="fleetCount">06</b></span></div><div id="fleetGrid" class="fleet-grid">
+  <article class="fleet-card"><div class="fleet-img img-hiace"></div><div class="fleet-info"><span>01 / FAMILY & GROUPS</span><h3>Toyota Hiace</h3><p>14 seats · Comfortable group travel</p></div></article>
+  <article class="fleet-card"><div class="fleet-img img-grand"></div><div class="fleet-info"><span>02 / PREMIUM GROUPS</span><h3>Grand Cabin Hiace</h3><p>16 seats · Air-conditioned</p></div></article>
+  <article class="fleet-card"><div class="fleet-img img-hiroof"></div><div class="fleet-info"><span>03 / GROUP TRAVEL</span><h3>HiRoof</h3><p>Extra headroom for your journey</p></div></article>
+  <article class="fleet-card"><div class="fleet-img img-coaster"></div><div class="fleet-info"><span>04 / LARGE GROUPS</span><h3>Coaster</h3><p>35 seats · Group transport</p></div></article>
+  <article class="fleet-card"><div class="fleet-img img-hino"></div><div class="fleet-info"><span>05 / EVENTS & GROUPS</span><h3>Hino Bus</h3><p>65 seats · Large group transport</p></div></article>
+  <article class="fleet-card"><div class="fleet-img img-mini"></div><div class="fleet-info"><span>06 / MID-SIZE GROUPS</span><h3>AC Mini Bus</h3><p>25 seats · Air-conditioned</p></div></article>
+</div></section>
+<section class="services-section"><div><div class="section-kicker">WHEREVER YOU'RE HEADED</div><h2>Transport for <em>every occasion.</em></h2></div><div class="services-grid"><div><b>01</b><h3>Wedding & Events</h3><p>Guest transportation for your special occasions.</p></div><div><b>02</b><h3>Corporate Travel</h3><p>Group movement for teams, offices and businesses.</p></div><div><b>03</b><h3>Picnic & Farmhouse</h3><p>Plan your group outing and weekend trips.</p></div><div><b>04</b><h3>Custom Transport</h3><p>Tell us your route and requirements.</p></div></div></section>
+<section class="contact-section"><div><div class="section-kicker">LET'S TALK</div><h2>Have a trip in <em>mind?</em></h2><p>Send us your pickup and drop-off details. We'll help you find the right vehicle.</p></div><div class="contact-panel"><span>RAO TRANSPORT SERVICES</span><a id="contactPhoneLink" href="tel:03265913619"><strong id="contactPhone">0326 5913619</strong> <small>CALL / WHATSAPP ↗</small></a><a id="contactEmail" href="mailto:raotransportservices@gmail.com">raotransportservices@gmail.com</a><small>KARACHI, PAKISTAN</small></div></section>
+</main><footer><a class="brand footer-brand" href="#"><span class="brand-mark">RT</span><span>RAO <b>TRANSPORT</b><small>SERVICES · KARACHI</small></span></a><span>© <span id="year"></span> Rao Transport Services. All rights reserved.</span><a href="admin.html" class="admin-link">Admin</a></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
