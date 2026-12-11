@@ -7,7 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="#"><span class="brand-mark">RT</span><span>RAO <b>TRANSPORT</b><small>SERVICES · KARACHI</small></span></a><a class="nav-cta" href="#booking">Book a Vehicle <span>↗</span></a></header>
@@ -26,11 +28,14 @@
   <div class="form-grid">
     <label>YOUR NAME<input id="customerName" required placeholder="Enter your name"></label>
     <label>PHONE / WHATSAPP<input id="customerPhone" required inputmode="tel" placeholder="03XX XXXXXXX"></label>
-    <label class="wide">PICKUP LOCATION<input id="pickup" required placeholder="Where should we pick you up?"></label>
-    <label class="wide">DROP-OFF LOCATION<input id="dropoff" required placeholder="Where are you going?"></label>
+    <label class="wide">PICKUP LOCATION<input id="pickup" required placeholder="Search Karachi area or choose on map"><button class="map-pick-btn" type="button" data-map-target="pickup">Choose pickup on map</button><input id="pickupCoords" type="hidden"></label>
+    <label class="wide">DROP-OFF LOCATION<input id="dropoff" required placeholder="Search Karachi area or choose on map"><button class="map-pick-btn" type="button" data-map-target="dropoff">Choose drop-off on map</button><input id="dropoffCoords" type="hidden"></label>
+    <div class="wide map-picker-wrap"><div class="map-instructions"><b>Choose locations on the map</b><span>Search an area, then tap the map to set the selected pickup or drop-off point.</span><button id="useMyLocation" type="button">Use my current location</button></div><div id="bookingMap" aria-label="Karachi location picker"></div><p id="mapStatus" class="form-foot">Map starts around Karachi. Select pickup or drop-off above before tapping the map.</p></div>
     <label>PICKUP DATE & TIME<input id="pickupDate" type="datetime-local" required></label>
     <label>DROP DATE & TIME<input id="dropDate" type="datetime-local"></label>
     <label class="wide">SELECT VEHICLE<select id="vehicleSelect" required><option value="">Choose a vehicle</option><option>Toyota Hiace — 14 seats</option><option>Grand Cabin Hiace — 16 seats (AC)</option><option>HiRoof</option><option>Coaster — 35 seats</option><option>Hino Bus — 65 seats</option><option>AC Mini Bus — 25 seats</option><option>Need guidance / Not sure</option></select></label>
+    <label>PAYMENT PREFERENCE<select id="paymentMethod" required><option value="">Choose payment method</option><option>Cash</option><option>Bank transfer (details to be shared)</option><option>JazzCash (details to be shared)</option><option>Easypaisa (details to be shared)</option><option>Discuss with Rao Transport Services</option></select></label>
+    <label>PAYMENT STATUS<select id="paymentStatus"><option>Not paid yet — request a quote</option><option>Will pay advance after confirmation</option><option>Paid advance (to be verified by team)</option></select></label>
     <label class="wide">ADDITIONAL DETAILS<textarea id="notes" rows="2" placeholder="Trip purpose, number of passengers or any other details (optional)"></textarea></label>
   </div>
   <button class="btn primary submit-btn" type="submit">Send Booking Request on WhatsApp <span>↗</span></button>
@@ -46,6 +51,8 @@
 </div></section>
 <section class="services-section"><div><div class="section-kicker">WHEREVER YOU'RE HEADED</div><h2>Transport for <em>every occasion.</em></h2></div><div class="services-grid"><div><b>01</b><h3>Wedding & Events</h3><p>Guest transportation for your special occasions.</p></div><div><b>02</b><h3>Corporate Travel</h3><p>Group movement for teams, offices and businesses.</p></div><div><b>03</b><h3>Picnic & Farmhouse</h3><p>Plan your group outing and weekend trips.</p></div><div><b>04</b><h3>Custom Transport</h3><p>Tell us your route and requirements.</p></div></div></section>
 <section class="contact-section"><div><div class="section-kicker">LET'S TALK</div><h2>Have a trip in <em>mind?</em></h2><p>Send us your pickup and drop-off details. We'll help you find the right vehicle.</p></div><div class="contact-panel"><span>RAO TRANSPORT SERVICES</span><a id="contactPhoneLink" href="tel:03265913619"><strong id="contactPhone">0326 5913619</strong> <small>CALL / WHATSAPP ↗</small></a><a id="contactEmail" href="mailto:raotransportservices@gmail.com">raotransportservices@gmail.com</a><small>KARACHI, PAKISTAN</small></div></section>
-</main><footer><a class="brand footer-brand" href="#"><span class="brand-mark">RT</span><span>RAO <b>TRANSPORT</b><small>SERVICES · KARACHI</small></span></a><span>© <span id="year"></span> Rao Transport Services. All rights reserved.</span><a href="admin.html" class="admin-link">Admin</a></footer>
+</main>
+<div id="imageLightbox" class="image-lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview"><button id="closeLightbox" type="button" aria-label="Close image">×</button><img id="lightboxImage" alt="Expanded photo"></div>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">RT</span><span>RAO <b>TRANSPORT</b><small>SERVICES · KARACHI</small></span></a><span>© <span id="year"></span> Rao Transport Services. All rights reserved.</span><a href="admin.html" class="admin-link">Admin</a></footer>
 <script src="config.js"></script><script src="app.js"></script>
 </body></html>
