@@ -11,3 +11,36 @@
 .image-lightbox{position:fixed;inset:0;z-index:9999;background:rgba(5,15,24,.92);display:flex;align-items:center;justify-content:center;padding:5vw}
 .image-lightbox[hidden]{display:none}.image-lightbox img{max-width:94vw;max-height:88vh;object-fit:contain;background:#fff}.image-lightbox button{position:absolute;top:18px;right:24px;border:0;background:transparent;color:#fff;font-size:42px;cursor:pointer}.modal-open{overflow:hidden}
 @media(max-width:760px){#bookingMap{height:300px}.map-instructions{align-items:flex-start}.map-instructions span{flex-basis:100%}}
+
+/* Footer contact actions: separate phone call and WhatsApp chat */
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:2px}.contact-panel .contact-action{display:flex;flex-direction:column;gap:5px;padding:12px 14px;border:1px solid #dce3e4;min-width:125px}.contact-panel .contact-action strong{font:800 15px Manrope;color:#102b45}.contact-panel .contact-action small{font-size:8px;letter-spacing:1px;color:#b78a4d}.contact-panel .whatsapp-action{background:#f1f7f2;border-color:#cbdccd}.contact-panel .whatsapp-action strong{color:#245c36}
+@media(max-width:760px){.contact-actions{gap:9px}.contact-panel .contact-action{flex:1;min-width:0}}
+
+/* RAO TRANSPORT SERVICES — LUXURY BLACK & GOLD THEME
+   Visual-only overrides. Existing booking, map, payment, WhatsApp and admin logic is unchanged. */
+:root{color-scheme:dark;--lux-black:#090909;--lux-panel:#111111;--lux-panel2:#171512;--lux-gold:#c9a45c;--lux-gold-light:#e2c783;--lux-muted:#b7ad9b;--lux-line:rgba(201,164,92,.28)}
+html{background:var(--lux-black)}
+body{background:var(--lux-black);color:#f5f0e6}
+.topbar{background:#090909;border-bottom:1px solid var(--lux-line)}
+.brand{color:#f8f2e7}.brand-mark{background:linear-gradient(145deg,#e0c27b,#9b7435);color:#100d08;border-radius:50%;font-weight:900}.brand small{color:#b9a77f}
+.nav-cta{color:var(--lux-gold-light);border:1px solid var(--lux-line);padding:12px 18px;transition:.2s}.nav-cta:hover{background:var(--lux-gold);color:#090909}
+.hero{background:radial-gradient(ellipse at 85% 20%,#282116 0,#11100e 42%,#090909 78%);color:#f7f0e3;padding-top:82px;padding-bottom:82px}
+.eyebrow,.section-kicker{color:var(--lux-gold);letter-spacing:2.5px}.eyebrow i,.tag-dot{background:var(--lux-gold)}
+.hero h1,.booking-heading h2,.section-title-row h2,.services-section h2,.contact-section h2{color:#f8f1e5;letter-spacing:-1.6px}
+.hero h1 em,.booking-heading h2 em,.section-title-row h2 em,.services-section h2 em,.contact-section h2 em{color:var(--lux-gold-light);font-style:normal}
+.hero-copy>p,.booking-heading p,.section-title-row p,.contact-section p{color:#c0b7a8;line-height:1.8}
+.btn.primary,.submit-btn{background:linear-gradient(135deg,#e2c783,#b58a43);color:#100d08;border:1px solid #e2c783;font-weight:800;box-shadow:0 8px 24px rgba(201,164,92,.15)}
+.btn.primary:hover,.submit-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.text-link{color:var(--lux-gold-light)}
+.hero-proof{border-top-color:var(--lux-line);color:#f2eadb}.hero-proof>span:first-child{color:var(--lux-gold)}.hero-proof small{color:#a99f8e}.proof-line{background:var(--lux-line)}
+.hero-visual{background:#17130d;border:1px solid var(--lux-line);box-shadow:0 22px 60px rgba(0,0,0,.4)}.hero-photo{background-color:#17130d;filter:saturate(.78)}.photo-tag{color:#fff}.hero-stamp{background:linear-gradient(145deg,#e2c783,#a77c38);color:#100d08}
+.booking-section{background:#0d0c0a;color:#f5f0e6}.booking-heading p{color:#b9b0a1}.step-note,.fleet-count{color:#a99e8c}.step-note b,.fleet-count b{color:var(--lux-gold-light)}
+.booking-card{background:#15130f;border:1px solid var(--lux-line);box-shadow:0 20px 55px rgba(0,0,0,.24)}
+.form-grid label{color:#d6c49b}.form-grid input,.form-grid select,.form-grid textarea{background:#0c0b09;color:#f5f0e6;border:1px solid #49402f;border-radius:2px}.form-grid input::placeholder,.form-grid textarea::placeholder{color:#82796a}.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus{border-color:var(--lux-gold);box-shadow:0 0 0 2px rgba(201,164,92,.1)}
+.map-pick-btn{background:#17130e;color:var(--lux-gold-light);border-color:var(--lux-gold)}.map-picker-wrap{background:#100f0d;border-color:var(--lux-line)}.map-instructions{color:#c4b9a7}.map-instructions b{color:var(--lux-gold-light)}.map-instructions button{background:var(--lux-gold);color:#100d08}#bookingMap{border:1px solid var(--lux-line)}.form-foot{color:#a99f8e}
+.fleet-section{background:#11100e;color:#f5f0e6}.fleet-card{background:#171512;border:1px solid var(--lux-line);transition:transform .2s,border-color .2s}.fleet-card:hover{transform:translateY(-3px);border-color:var(--lux-gold)}.fleet-img{background-color:#0e0d0b;filter:saturate(.75)}.fleet-info{background:#171512}.fleet-info span{color:var(--lux-gold)}.fleet-info h3{color:#f5eddf}.fleet-info p{color:#b4aa99}
+.services-section{background:linear-gradient(120deg,#17130d,#090909);color:#f7f0e3;border-top:1px solid var(--lux-line);border-bottom:1px solid var(--lux-line)}.services-section .section-kicker{color:var(--lux-gold)}.services-grid>div{border-top-color:var(--lux-line)}.services-grid b{color:var(--lux-gold-light)}.services-grid p{color:#b9b0a1}
+.contact-section{background:#0d0c0a;color:#f5f0e6}.contact-panel{background:#171512;border:1px solid var(--lux-line);border-left:3px solid var(--lux-gold);box-shadow:0 14px 40px rgba(0,0,0,.25)}.contact-panel>span,.contact-panel small{color:#b5a27d}.contact-panel strong{color:#f4ead6}.contact-panel .contact-action{border-color:var(--lux-line);background:#100f0d}.contact-panel .contact-action strong{color:#f4ead6}.contact-panel .contact-action small{color:var(--lux-gold-light)}.contact-panel .whatsapp-action{background:#101811;border-color:#35513b}.contact-panel .whatsapp-action strong{color:#a9d4ad}.contact-panel>a:nth-of-type(2){color:#c8bda9}
+footer{background:#070707;border-top:1px solid var(--lux-line);color:#9f9584}.footer-brand{color:#f5eddf}.admin-link{color:var(--lux-gold)}
+.image-lightbox{background:rgba(0,0,0,.96)}
+@media(max-width:760px){.hero{padding-top:55px;padding-bottom:55px}.hero-visual{border:1px solid var(--lux-line)}.booking-card{padding:18px}.fleet-card{border-radius:2px}.contact-panel{min-width:0}}

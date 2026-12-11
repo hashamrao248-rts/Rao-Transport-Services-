@@ -35,6 +35,7 @@
     const whatsapp = (settings.whatsapp_number || cfg.whatsappNumber || "923265913619").replace(/\D/g, "");
     setText("contactPhone", phone);
     const phoneLink = $("contactPhoneLink"); if (phoneLink) phoneLink.href = "tel:" + phone.replace(/[^\d+]/g, "");
+    const whatsappLink = $("contactWhatsappLink"); if (whatsappLink) whatsappLink.href = "https://wa.me/" + whatsapp;
     const emailLink = $("contactEmail"); if (emailLink) { emailLink.textContent = email; emailLink.href = "mailto:" + email; }
     cfg.whatsappNumber = whatsapp;
   }
