@@ -52,3 +52,11 @@ NOTES
 - Vehicle photos can be changed in the admin panel. The initial fleet cards use sample web photos until you upload your actual fleet photos.
 - Check all contact details and vehicle information before sharing the site with customers.
 - If you later change config.js, redeploy the project.
+
+
+UPDATE NOTES (December 2026)
+- Fixed a JavaScript syntax error in app.js that stopped all public-site JavaScript from running.
+- Public site now loads active vehicles and contact settings from Supabase and applies the saved homepage hero image.
+- Admin contact settings now include an optional homepage banner photo upload.
+- Before deploying this updated version, run supabase-migration-homepage-image.sql once in Supabase SQL Editor.
+- Then upload/commit all updated project files to GitHub and redeploy on Vercel.
